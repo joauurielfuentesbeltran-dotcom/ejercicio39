@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f1f5f9;
+    font-family: sans-serif;
+}
+.tarjeta-encomienda {
+    width: 320px;
+    background-color: #ffffff;
+    border: 2px solid #1e3a8a;
+    margin: 40px auto;
+    padding: 25px 15px 20px;
+}
+.codigo-bus {
+    font-family: "Courier New", monospace;
+    font-weight: bold;
+    color: #ea580c;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+h1 {
+    font-size: 1.4rem;
+    color: #0f172a;
+    text-transform: capitalize;
+}
+.detalle-paquete {
+    margin-bottom: 15px;
+}
+.alerta-deposito {
+    color: #b91c1c;
+    font-style: italic;
+    font-size: 0.8rem;
+    border-top: 1px dotted #d1d5db;
+    padding-top: 8px;
+}
